@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Our Services | Vertex Project Management - Comprehensive Construction Management</title>
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&family=Playfair+Display:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Premium Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#1e3a5f',
+                        secondary: '#f4a261',
+                        accent: '#2c7da0',
+                        textDark: '#2d3748',
+                        lightBg: '#f8fafc',
+                        success: '#2e7d32',
+                        warning: '#ed6c02',
+                    },
+                    fontFamily: {
+                        heading: ['Playfair Display', 'serif'],
+                        body: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="font-body text-textDark bg-white">
+
+    <!-- Mobile Fixed Contact Button -->
+    <a href="tel:[PHONE]"
+        class="mobile-contact-fixed bg-secondary text-white p-4 rounded-full shadow-2xl lg:hidden flex items-center justify-center transition-all duration-300 hover:scale-110 z-50">
+        <i class="bi bi-telephone-fill text-xl"></i>
+    </a>
+
+    <!-- Premium Navbar -->
+    <nav
+        class="navbar-premium bg-white/95 backdrop-blur-sm sticky top-0 z-50 border-b border-gray-100 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center space-x-3 group cursor-pointer">
+                    <div class="logo-icon-wrapper">
+                        <i
+                            class="bi bi-building text-3xl text-primary transition-all duration-300 group-hover:text-secondary"></i>
+                    </div>
+                    <span class="font-heading text-2xl font-bold tracking-tight">
+                        <span class="text-primary">Vertex</span><span class="text-secondary">PM</span>
+                    </span>
+                </div>
+
+                <div class="hidden md:flex items-center space-x-1">
+                    <a href="index.html"
+                        class="nav-link px-4 py-2 rounded-lg font-medium transition-all duration-300">Home</a>
+                    <a href="about.html"
+                        class="nav-link px-4 py-2 rounded-lg font-medium transition-all duration-300">About</a>
+                    <a href="services.html"
+                        class="nav-link nav-link-active px-4 py-2 rounded-lg font-medium transition-all duration-300">Services</a>
+                    <a href="portfolio.html"
+                        class="nav-link px-4 py-2 rounded-lg font-medium transition-all duration-300">Portfolio</a>
+                    <a href="team.html"
+                        class="nav-link px-4 py-2 rounded-lg font-medium transition-all duration-300">Team</a>
+                    <a href="industries.html"
+                        class="nav-link px-4 py-2 rounded-lg font-medium transition-all duration-300">Industries</a>
+                    <a href="blog.html"
+                        class="nav-link px-4 py-2 rounded-lg font-medium transition-all duration-300">Insights</a>
+                    <a href="contact.html"
+                        class="btn-primary-premium ml-4 px-6 py-2 rounded-lg font-semibold transition-all duration-300 shadow-md hover:shadow-xl">Contact</a>
+                </div>
+
+                <button id="mobileMenuBtn"
+                    class="md:hidden text-primary text-3xl hover:text-secondary transition-colors">
+                    <i class="bi bi-list"></i>
+                </button>
+            </div>
+
+            <div id="mobileMenu" class="hidden md:hidden pb-6 flex flex-col space-y-3">
+                <a href="index.html" class="mobile-nav-link py-2 px-3 rounded-lg transition-all">Home</a>
+                <a href="about.html" class="mobile-nav-link py-2 px-3 rounded-lg transition-all">About</a>
+                <a href="services.html"
+                    class="mobile-nav-link py-2 px-3 rounded-lg transition-all bg-lightBg text-primary">Services</a>
+                <a href="portfolio.html" class="mobile-nav-link py-2 px-3 rounded-lg transition-all">Portfolio</a>
+                <a href="team.html" class="mobile-nav-link py-2 px-3 rounded-lg transition-all">Team</a>
+                <a href="industries.html" class="mobile-nav-link py-2 px-3 rounded-lg transition-all">Industries</a>
+                <a href="blog.html" class="mobile-nav-link py-2 px-3 rounded-lg transition-all">Insights</a>
+                <a href="contact.html"
+                    class="bg-primary text-white py-2 px-4 rounded-lg text-center font-semibold">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Page Hero -->
+        <section class="relative py-24 bg-gradient-to-r from-primary to-accent">
+            <div class="absolute inset-0 opacity-10"
+                style="background-image: url('https://placehold.co/1920x400/ffffff/white?text=Blueprint'); background-size: cover; background-position: center;">
+            </div>
+            <div class="relative max-w-7xl mx-auto px-6 text-center text-white" data-aos="fade-up">
+                <h1 class="text-5xl md:text-6xl font-heading font-bold mb-4">Comprehensive Services</h1>
+                <p class="text-xl max-w-3xl mx-auto">End-to-end project management solutions tailored to your unique
+                    needs</p>
+                <div class="flex justify-center gap-4 mt-8">
+                    <a href="#all-services" class="btn-premium btn-premium-outline px-6 py-3 rounded-lg">Explore
+                        Services</a>
+                    <a href="contact.html" class="btn-premium btn-premium-primary px-6 py-3 rounded-lg">Request
+                        Consultation</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Overview -->
+        <section id="all-services" class="py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="text-center mb-16" data-aos="fade-up">
+                    <span class="text-secondary font-semibold uppercase tracking-wide text-sm">What We Deliver</span>
+                    <h2 class="text-4xl md:text-5xl font-heading font-bold text-primary mt-2 mb-4">15 Core Services</h2>
+                    <p class="text-gray-600 max-w-2xl mx-auto text-lg">Every project phase covered with expertise,
+                        precision, and dedication</p>
+                </div>
+
+                <!-- Services Grid - All 15 Services -->
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                    <!-- Service 1 -->
+                    <div class="service-card bg-white rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100"
+                        data-aos="fade-up" data-aos-delay="0">
+                        <div class="w-14 h-14 bg-secondary/10 rounded-xl flex items-center justify-center mb-5">
+                            <i class="bi bi-building text-3xl text-secondary"></i>
+                        </div>
+                        <h3 class="text-xl font-heading font-bold text-primary mb-3">Construction Project Management
+                        </h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">Full lifecycle oversight from pre-construction
+                            to project closeout. Coordination of subcontractors, quality control, and milestone
+                            tracking.</p>
+                        <a href="contact.html"
+                            class="inline-flex items-center mt-4 text-secondary font-semibold text-sm hover:text-primary transition">Learn
+                            more <i class="bi bi-arrow-right ml-1"></i></a>
+                    </div>
+
+                    <!-- Service 2 -->
+                    <div class="service-card bg-white rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100"
+                        data-aos="fade-up" data-aos-delay="50">
+                        <div class="w-14 h-14 bg-secondary/10 rounded-xl flex items-center justify-center mb-5">
+                            <i class="bi bi-shop text-3xl text-secondary"></i>
+                        </div>
+                        <h3 class="text-xl font-heading font-bold text-primary mb-3">Commercial Project Management</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">Specialized management for office buildings,
+                            retail centers, hospitality venues, and mixed-use developments.</p>
+                        <a href="contact.html"
+                            class="inline-flex items-center mt-4 text-secondary font-semibold text-sm hover:text-primary transition">Learn
+                            more <i class="bi bi-arrow-right ml-1"></i></a>
+                    </div>
+
+                    <!-- Service 3 -->
+                    <div class="service-card bg-white rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100"
+                        data-aos="fade-up" data-aos-delay="100">
+                        <div class="w-14 h-14 bg-secondary/10 rounded-xl flex items-center justify-center mb-5">
+                            <i class="bi bi-house-heart text-3xl text-secondary"></i>
+                        </div>
+                        <h3 class="text-xl font-heading font-bold text-primary mb-3">Residential Project Management</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">Single-family homes, multi-family complexes,
+                            luxury estates, and townhome developments with personalized attention.</p>
+                        <a href="contact.html"
+                            class="inline-flex items-center mt-4 text-secondary font-semibold text-sm hover:text-primary transition">Learn
+                            more <i class="bi bi-arrow-right ml-1"></i></a>
+                    </div>
+
+                    <!-- Service 4 -->
+                    <div class="service-card bg-white rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100"
+                        data-aos="fade-up" data-aos-delay="150">
+                        <div class="w-14 h-14 bg-secondary/10 rounded-xl flex items-center justify-center mb-5">
+                            <i class="bi bi-tools text-3xl text-secondary"></i>
+                        </div>
+                        <h3 class="text-xl font-heading font-bold text-primary mb-3">Renovation & Remodel Management
+                        </h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">Seamless management of renovations,
+                            restorations, and adaptive reuse projects minimizing disruption and maximizing value.</p>
+                        <a href="contact.html"
+                            class="inline-flex items-center mt-4 text-secondary font-semibold text-sm hover:text-primary transition">Learn
+                            more <i class="bi bi-arrow-right ml-1"></i></a>
+                    </div>
+
+                    <!-- Service 5 -->
+                    <div class="service-card bg-white rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100"
+                        data-aos="fade-up" data-aos-delay="200">
+                        <div class="w-14 h-14 bg-secondary/10 rounded-xl flex items-center justify-center mb-5">
+                            <i class="bi bi-bridge text-3xl text-secondary"></i>
+                        </div>
+                        <h3 class="text-xl font-heading font-bold text-primary mb-3">Infrastructure Project Management
+                        </h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">Roads, bridges, utilities, and public works
+                            projects with rigorous compliance and stakeholder coordination.</p>
+                        <a href="contact.html"
+                            class="inline-flex items-center mt-4 text-secondary font-semibold text-sm hover:text-primary transition">Learn
+                            more <i class="bi bi-arrow-right ml-1"></i></a>
+                    </div>
+
+                    <!-- Service 6 -->
+                    <div class="service-card bg-white rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100"
+                        data-aos="fade-up" data-aos-delay="250">
+                        <div class="w-14 h-14 bg-secondary/10 rounded-xl flex items-center justify-center mb-5">
+                            <i class="bi bi-graph-up text-3xl text-secondary"></i>
+                        </div>
+                        <h3 class="text-xl font-heading font-bold text-primary mb-3">Real Estate Development Management
+                        </h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">End-to-end development oversight from site
+                            selection and entitlements to construction and asset disposition.</p>
+                        <a href="contact.html"
+                            class="inline-flex items-center mt-4 text-secondary font-semibold text-sm hover:text-primary transition">Learn
+                            more <i class="bi bi-arrow-right ml-1"></i></a>
+                    </div>
+
+                    <!-- Service 7 -->
+                    <div class="service-card bg-white rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100"
+                        data-aos="fade-up" data-aos-delay="300">
+                        <div class="w-14 h-14 bg-secondary/10 rounded-xl flex items-center justify-center mb-5">
+                            <i class="bi bi-person-badge text-3xl text-secondary"></i>
+                        </div>
+                        <h3 class="text-xl font-heading font-bold text-primary mb-3">Owner's Representation</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">Advocating for owners' interests throughout the
+                            project lifecycle, ensuring alignment with goals, budget, and schedule.</p>
+                        <a href="contact.html"
+                            class="inline-flex items-center mt-4 text-secondary font-semibold text-sm hover:text-primary transition">Learn
+                            more <i class="bi bi-arrow-right ml-1"></i></a>
+                    </div>
+
+                    <!-- Service 8 -->
+                    <div class="service-card bg-white rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100"
+                        data-aos="fade-up" data-aos-delay="350">
+                        <div class="w-14 h-14 bg-secondary/10 rounded-xl flex items-center justify-center mb-5">
+                            <i class="bi bi-calculator-fill text-3xl text-secondary"></i>
+                        </div>
+                        <h3 class="text-xl font-heading font-bold text-primary mb-3">Cost Estimation & Budget Management
+                        </h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">Accurate cost forecasting, value engineering,
+                            budget tracking, and cost control to maximize ROI.</p>
+                        <a href="contact.html"
+                            class="inline-flex items-center mt-4 text-secondary font-semibold text-sm hover:text-primary transition">Learn
+                            more <i class="bi bi-arrow-right ml-1"></i></a>
+                    </div>
+
+                    <!-- Service 9 -->
+                    <div class="service-card bg-white rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100"
+                        data-aos="fade-up" data-aos-delay="400">
+                        <div class="w-14 h-14 bg-secondary/10 rounded-xl flex items-center justify-center mb-5">
+                            <i class="bi bi-calendar-check text-3xl text-secondary"></i>
+                        </div>
+                        <h3 class="text-xl font-heading font-bold text-primary mb-3">Schedule Management & Planning</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">Critical path method scheduling, milestone
+                            tracking, and proactive delay mitigation strategies.</p>
+                        <a href="contact.html"
+                            class="inline-flex items-center mt-4 text-secondary font-semibold text-sm hover:text-primary transition">Learn
+                            more <i class="bi bi-arrow-right ml-1"></i></a>
+                    </div>
+
+                    <!-- Service 10 -->
+                    <div class="service-card bg-white rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100"
+                        data-aos="fade-up" data-aos-delay="450">
+                        <div class="w-14 h-14 bg-secondary/10 rounded-xl flex items-center justify-center mb-5">
+                            <i class="bi bi-shield-check text-3xl text-secondary"></i>
+                        </div>
+                        <h3 class="text-xl font-heading font-bold text-primary mb-3">Quality Control & Safety Compliance
+                        </h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">Rigorous quality assurance programs and
+                            OSHA-compliant safety protocols ensuring zero-incident performance.</p>
+                        <a href="contact.html"
+                            class="inline-flex items-center mt-4 text-secondary font-semibold text-sm hover:text-primary transition">Learn
+                            more <i class="bi bi-arrow-right ml-1"></i></a>
+                    </div>
+
+                    <!-- Service 11 -->
+                    <div class="service-card bg-white rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100"
+                        data-aos="fade-up" data-aos-delay="500">
+                        <div class="w-14 h-14 bg-secondary/10 rounded-xl flex items-center justify-center mb-5">
+                            <i class="bi bi-file-text text-3xl text-secondary"></i>
+                        </div>
+                        <h3 class="text-xl font-heading font-bold text-primary mb-3">Contract Administration</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">Comprehensive contract management, procurement,
+                            and legal compliance to protect client interests.</p>
+                        <a href="contact.html"
+                            class="inline-flex items-center mt-4 text-secondary font-semibold text-sm hover:text-primary transition">Learn
+                            more <i class="bi bi-arrow-right ml-1"></i></a>
+                    </div>
+
+                    <!-- Service 12 -->
+                    <div class="service-card bg-white rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100"
+                        data-aos="fade-up" data-aos-delay="550">
+                        <div class="w-14 h-14 bg-secondary/10 rounded-xl flex items-center justify-center mb-5">
+                            <i class="bi bi-exclamation-triangle text-3xl text-secondary"></i>
+                        </div>
+                        <h3 class="text-xl font-heading font-bold text-primary mb-3">Risk Management</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">Proactive identification and mitigation of
+                            project risks, insurance coordination, and contingency planning.</p>
+                        <a href="contact.html"
+                            class="inline-flex items-center mt-4 text-secondary font-semibold text-sm hover:text-primary transition">Learn
+                            more <i class="bi bi-arrow-right ml-1"></i></a>
+                    </div>
+
+                    <!-- Service 13 -->
+                    <div class="service-card bg-white rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100"
+                        data-aos="fade-up" data-aos-delay="600">
+                        <div class="w-14 h-14 bg-secondary/10 rounded-xl flex items-center justify-center mb-5">
+                            <i class="bi bi-coin text-3xl text-secondary"></i>
+                        </div>
+                        <h3 class="text-xl font-heading font-bold text-primary mb-3">Value Engineering</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">Optimizing project costs without compromising
+                            quality, functionality, or aesthetics.</p>
+                        <a href="contact.html"
+                            class="inline-flex items-center mt-4 text-secondary font-semibold text-sm hover:text-primary transition">Learn
+                            more <i class="bi bi-arrow-right ml-1"></i></a>
+                    </div>
+
+                    <!-- Service 14 -->
+                    <div class="service-card bg-white rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100"
+                        data-aos="fade-up" data-aos-delay="650">
+                        <div class="w-14 h-14 bg-secondary/10 rounded-xl flex items-center justify-center mb-5">
+                            <i class="bi bi-eye text-3xl text-secondary"></i>
+                        </div>
+                        <h3 class="text-xl font-heading font-bold text-primary mb-3">Site Supervision</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">On-site management ensuring daily operations
+                            align with plans, specifications, and safety standards.</p>
+                        <a href="contact.html"
+                            class="inline-flex items-center mt-4 text-secondary font-semibold text-sm hover:text-primary transition">Learn
+                            more <i class="bi bi-arrow-right ml-1"></i></a>
+                    </div>
+
+                    <!-- Service 15 -->
+                    <div class="service-card bg-white rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100"
+                        data-aos="fade-up" data-aos-delay="700">
+                        <div class="w-14 h-14 bg-secondary/10 rounded-xl flex items-center justify-center mb-5">
+                            <i class="bi bi-check2-circle text-3xl text-secondary"></i>
+                        </div>
+                        <h3 class="text-xl font-heading font-bold text-primary mb-3">Project Closeout & Handover</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">Seamless transition including punch lists,
+                            as-built documentation, training, and warranty management.</p>
+                        <a href="contact.html"
+                            class="inline-flex items-center mt-4 text-secondary font-semibold text-sm hover:text-primary transition">Learn
+                            more <i class="bi bi-arrow-right ml-1"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us Section -->
+        <section class="py-24 bg-lightBg">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div data-aos="fade-right">
+                        <span class="text-secondary font-semibold uppercase tracking-wide text-sm">Why Vertex</span>
+                        <h2 class="text-4xl font-heading font-bold text-primary mt-2 mb-6">The Vertex Advantage</h2>
+                        <div class="space-y-4">
+                            <div class="flex gap-3"><i class="bi bi-check-lg text-secondary text-xl"></i>
+                                <p><strong class="text-primary">15+ Years Average Experience</strong> — Senior
+                                    leadership with deep industry expertise</p>
+                            </div>
+                            <div class="flex gap-3"><i class="bi bi-check-lg text-secondary text-xl"></i>
+                                <p><strong class="text-primary">Technology-Driven</strong> — Cutting-edge project
+                                    management software and BIM integration</p>
+                            </div>
+                            <div class="flex gap-3"><i class="bi bi-check-lg text-secondary text-xl"></i>
+                                <p><strong class="text-primary">Nationwide Reach</strong> — Projects across 20+ states
+                                    with local market knowledge</p>
+                            </div>
+                            <div class="flex gap-3"><i class="bi bi-check-lg text-secondary text-xl"></i>
+                                <p><strong class="text-primary">Sustainability Focus</strong> — LEED-certified
+                                    professionals committed to green building</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-2 gap-4" data-aos="fade-left">
+                        <div class="bg-white p-6 rounded-xl text-center shadow-md">
+                            <div class="text-3xl font-bold text-primary">98%</div>
+                            <p class="text-gray-600 text-sm">Client Retention Rate</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl text-center shadow-md">
+                            <div class="text-3xl font-bold text-primary">$2.5B+</div>
+                            <p class="text-gray-600 text-sm">Project Value Managed</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl text-center shadow-md">
+                            <div class="text-3xl font-bold text-primary">24/7</div>
+                            <p class="text-gray-600 text-sm">Support & Communication</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl text-center shadow-md">
+                            <div class="text-3xl font-bold text-primary">100%</div>
+                            <p class="text-gray-600 text-sm">On-Time Delivery Rate</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Process Timeline Visualization -->
+        <section class="py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="text-center mb-16" data-aos="fade-up">
+                    <span class="text-secondary font-semibold uppercase tracking-wide">Our Process</span>
+                    <h2 class="text-4xl font-heading font-bold text-primary mt-2">How We Work</h2>
+                    <p class="text-gray-600 max-w-2xl mx-auto">A structured, transparent approach from start to finish
+                    </p>
+                </div>
+                <div class="grid md:grid-cols-5 gap-4 relative">
+                    <div class="text-center p-4" data-aos="fade-up" data-aos-delay="0">
+                        <div
+                            class="w-16 h-16 bg-primary text-white rounded-full flex items-center justify-center mx-auto mb-4 text-2xl font-bold">
+                            1</div>
+                        <h3 class="font-bold text-primary">Discovery</h3>
+                        <p class="text-sm text-gray-500">Goals assessment & planning</p>
+                    </div>
+                    <div class="text-center p-4" data-aos="fade-up" data-aos-delay="100">
+                        <div
+                            class="w-16 h-16 bg-primary text-white rounded-full flex items-center justify-center mx-auto mb-4 text-2xl font-bold">
+                            2</div>
+                        <h3 class="font-bold text-primary">Design & Budget</h3>
+                        <p class="text-sm text-gray-500">Cost estimation & value engineering</p>
+                    </div>
+                    <div class="text-center p-4" data-aos="fade-up" data-aos-delay="200">
+                        <div
+                            class="w-16 h-16 bg-primary text-white rounded-full flex items-center justify-center mx-auto mb-4 text-2xl font-bold">
+                            3</div>
+                        <h3 class="font-bold text-primary">Procurement</h3>
+                        <p class="text-sm text-gray-500">Contractor selection & bidding</p>
+                    </div>
+                    <div class="text-center p-4" data-aos="fade-up" data-aos-delay="300">
+                        <div
+                            class="w-16 h-16 bg-primary text-white rounded-full flex items-center justify-center mx-auto mb-4 text-2xl font-bold">
+                            4</div>
+                        <h3 class="font-bold text-primary">Construction</h3>
+                        <p class="text-sm text-gray-500">Active management & quality control</p>
+                    </div>
+                    <div class="text-center p-4" data-aos="fade-up" data-aos-delay="400">
+                        <div
+                            class="w-16 h-16 bg-primary text-white rounded-full flex items-center justify-center mx-auto mb-4 text-2xl font-bold">
+                            5</div>
+                        <h3 class="font-bold text-primary">Closeout</h3>
+                        <p class="text-sm text-gray-500">Handover & warranty support</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="py-20 bg-gradient-to-r from-primary to-accent text-white">
+            <div class="max-w-5xl mx-auto px-6 text-center" data-aos="zoom-in">
+                <h2 class="text-3xl md:text-4xl font-heading font-bold mb-4">Ready to Bring Your Project to Life?</h2>
+                <p class="text-xl mb-8 opacity-90">Let's discuss how our services can meet your unique needs</p>
+                <a href="contact.html"
+                    class="btn-premium btn-premium-primary px-8 py-4 text-lg rounded-xl inline-flex items-center gap-2">Request
+                    a Consultation <i class="bi bi-arrow-right"></i></a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Premium Footer -->
+    <footer class="footer-premium bg-primary text-white pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-10">
+                <div>
+                    <div class="flex items-center gap-2 mb-4">
+                        <i class="bi bi-building text-3xl text-secondary"></i>
+                        <span class="font-heading text-2xl font-bold">Vertex<span
+                                class="text-secondary">PM</span></span>
+                    </div>
+                    <p class="text-gray-300 text-sm leading-relaxed">Trusted project & construction managers delivering
+                        excellence across residential, commercial, and industrial sectors.</p>
+                    <div class="flex gap-4 mt-6">
+                        <a href="#"
+                            class="social-icon w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-secondary transition-colors"><i
+                                class="bi bi-linkedin"></i></a>
+                        <a href="#"
+                            class="social-icon w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-secondary transition-colors"><i
+                                class="bi bi-instagram"></i></a>
+                        <a href="#"
+                            class="social-icon w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-secondary transition-colors"><i
+                                class="bi bi-twitter-x"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-heading text-xl font-bold mb-4">Our Office</h4>
+                    <address class="not-italic text-gray-300 text-sm leading-relaxed">
+                        [OFFICE ADDRESS]<br>
+                        New York, NY 10001<br>
+                        <span class="block mt-2">📞 [PHONE]</span>
+                        <span>✉️ [EMAIL]</span>
+                    </address>
+                </div>
+                <div>
+                    <h4 class="font-heading text-xl font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-gray-300 text-sm">
+                        <li><a href="client-portal.html" class="hover:text-secondary transition">Client Portal</a></li>
+                        <li><a href="resources.html" class="hover:text-secondary transition">Resource Library</a></li>
+                        <li><a href="careers.html" class="hover:text-secondary transition">Careers</a></li>
+                        <li><a href="terms.html" class="hover:text-secondary transition">Terms of Service</a></li>
+                        <li><a href="privacy.html" class="hover:text-secondary transition">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-heading text-xl font-bold mb-4">Newsletter</h4>
+                    <p class="text-gray-300 text-sm mb-3">Industry insights, project updates, and case studies.</p>
+                    <div class="flex">
+                        <input type="email" placeholder="Your email"
+                            class="flex-1 px-4 py-2 rounded-l-lg text-black focus:outline-none focus:ring-2 focus:ring-secondary">
+                        <button
+                            class="bg-secondary px-5 rounded-r-lg text-primary font-bold hover:bg-accent hover:text-white transition">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-12 pt-6 text-center text-gray-400 text-sm">
+                © 2025 Vertex Project Management — Licensed & Insured | PMI Registered Education Provider | Safety First
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 800, once: true, offset: 100 });
+
+        const mobileBtn = document.getElementById('mobileMenuBtn');
+        if (mobileBtn) {
+            mobileBtn.addEventListener('click', () => {
+                document.getElementById('mobileMenu').classList.toggle('hidden');
+            });
+        }
+
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('.navbar-premium');
+            if (window.scrollY > 50) {
+                nav.classList.add('nav-scrolled');
+            } else {
+                nav.classList.remove('nav-scrolled');
+            }
+        });
+    </script>
+</body>
+
+</html>

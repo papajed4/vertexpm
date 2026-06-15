@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Resource Library | Vertex Project Management - Whitepapers, Guides & Templates</title>
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&family=Playfair+Display:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Premium Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#1e3a5f',
+                        secondary: '#f4a261',
+                        accent: '#2c7da0',
+                        textDark: '#2d3748',
+                        lightBg: '#f8fafc',
+                        success: '#2e7d32',
+                        warning: '#ed6c02',
+                    },
+                    fontFamily: {
+                        heading: ['Playfair Display', 'serif'],
+                        body: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .resource-card {
+            transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+
+        .resource-card:hover {
+            transform: translateY(-6px);
+        }
+
+        .category-chip.active {
+            background-color: #1e3a5f;
+            color: white;
+            border-color: #1e3a5f;
+        }
+
+        .category-chip {
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .category-chip:hover:not(.active) {
+            background-color: #f4a261;
+            color: #1e3a5f;
+            border-color: #f4a261;
+        }
+    </style>
+</head>
+
+<body class="font-body text-textDark bg-white">
+
+    <!-- Mobile Fixed Contact Button -->
+    <a href="tel:[PHONE]"
+        class="mobile-contact-fixed bg-secondary text-white p-4 rounded-full shadow-2xl lg:hidden flex items-center justify-center transition-all duration-300 hover:scale-110 z-50">
+        <i class="bi bi-telephone-fill text-xl"></i>
+    </a>
+
+    <!-- Premium Navbar -->
+    <nav
+        class="navbar-premium bg-white/95 backdrop-blur-sm sticky top-0 z-50 border-b border-gray-100 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center space-x-3 group cursor-pointer">
+                    <div class="logo-icon-wrapper">
+                        <i
+                            class="bi bi-building text-3xl text-primary transition-all duration-300 group-hover:text-secondary"></i>
+                    </div>
+                    <span class="font-heading text-2xl font-bold tracking-tight">
+                        <span class="text-primary">Vertex</span><span class="text-secondary">PM</span>
+                    </span>
+                </div>
+
+                <div class="hidden md:flex items-center space-x-1">
+                    <a href="index.html"
+                        class="nav-link px-4 py-2 rounded-lg font-medium transition-all duration-300">Home</a>
+                    <a href="about.html"
+                        class="nav-link px-4 py-2 rounded-lg font-medium transition-all duration-300">About</a>
+                    <a href="services.html"
+                        class="nav-link px-4 py-2 rounded-lg font-medium transition-all duration-300">Services</a>
+                    <a href="portfolio.html"
+                        class="nav-link px-4 py-2 rounded-lg font-medium transition-all duration-300">Portfolio</a>
+                    <a href="team.html"
+                        class="nav-link px-4 py-2 rounded-lg font-medium transition-all duration-300">Team</a>
+                    <a href="industries.html"
+                        class="nav-link px-4 py-2 rounded-lg font-medium transition-all duration-300">Industries</a>
+                    <a href="blog.html"
+                        class="nav-link px-4 py-2 rounded-lg font-medium transition-all duration-300">Insights</a>
+                    <a href="contact.html"
+                        class="btn-primary-premium ml-4 px-6 py-2 rounded-lg font-semibold transition-all duration-300 shadow-md hover:shadow-xl">Contact</a>
+                </div>
+
+                <button id="mobileMenuBtn"
+                    class="md:hidden text-primary text-3xl hover:text-secondary transition-colors">
+                    <i class="bi bi-list"></i>
+                </button>
+            </div>
+
+            <div id="mobileMenu" class="hidden md:hidden pb-6 flex flex-col space-y-3">
+                <a href="index.html" class="mobile-nav-link py-2 px-3 rounded-lg transition-all">Home</a>
+                <a href="about.html" class="mobile-nav-link py-2 px-3 rounded-lg transition-all">About</a>
+                <a href="services.html" class="mobile-nav-link py-2 px-3 rounded-lg transition-all">Services</a>
+                <a href="portfolio.html" class="mobile-nav-link py-2 px-3 rounded-lg transition-all">Portfolio</a>
+                <a href="team.html" class="mobile-nav-link py-2 px-3 rounded-lg transition-all">Team</a>
+                <a href="industries.html" class="mobile-nav-link py-2 px-3 rounded-lg transition-all">Industries</a>
+                <a href="blog.html" class="mobile-nav-link py-2 px-3 rounded-lg transition-all">Insights</a>
+                <a href="contact.html"
+                    class="bg-primary text-white py-2 px-4 rounded-lg text-center font-semibold">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Page Hero -->
+        <section class="relative py-20 bg-gradient-to-r from-primary to-accent">
+            <div class="absolute inset-0 opacity-10"
+                style="background-image: url('https://placehold.co/1920x400/ffffff/white?text=Resource+Library'); background-size: cover; background-position: center;">
+            </div>
+            <div class="relative max-w-7xl mx-auto px-6 text-center text-white" data-aos="fade-up">
+                <h1 class="text-4xl md:text-5xl font-heading font-bold mb-4">Resource Library</h1>
+                <p class="text-xl max-w-2xl mx-auto">Expert insights, practical guides, and professional templates to
+                    support your project success</p>
+                <div class="flex justify-center gap-4 mt-6">
+                    <div class="bg-white/20 backdrop-blur-sm px-4 py-2 rounded-full text-sm"><i
+                            class="bi bi-file-text"></i> 15+ Whitepapers</div>
+                    <div class="bg-white/20 backdrop-blur-sm px-4 py-2 rounded-full text-sm"><i
+                            class="bi bi-journal-bookmark-fill"></i> 20+ Guides</div>
+                    <div class="bg-white/20 backdrop-blur-sm px-4 py-2 rounded-full text-sm"><i class="bi bi-table"></i>
+                        10+ Templates</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Search and Categories -->
+        <section class="py-8 bg-lightBg">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="flex flex-col md:flex-row justify-between gap-4">
+                    <div class="relative flex-1 max-w-md">
+                        <i class="bi bi-search absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-400"></i>
+                        <input type="text" id="searchInput" placeholder="Search resources by title, topic, or author..."
+                            class="w-full pl-10 pr-4 py-3 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-secondary focus:border-transparent">
+                    </div>
+                    <div class="flex flex-wrap gap-2" id="categoryContainer">
+                        <button data-category="all"
+                            class="category-chip active px-4 py-2 rounded-full border-2 border-primary text-primary font-medium transition-all">All
+                            Resources</button>
+                        <button data-category="whitepaper"
+                            class="category-chip px-4 py-2 rounded-full border-2 border-gray-300 text-gray-600 font-medium transition-all">Whitepapers</button>
+                        <button data-category="guide"
+                            class="category-chip px-4 py-2 rounded-full border-2 border-gray-300 text-gray-600 font-medium transition-all">Guides</button>
+                        <button data-category="template"
+                            class="category-chip px-4 py-2 rounded-full border-2 border-gray-300 text-gray-600 font-medium transition-all">Templates</button>
+                        <button data-category="case-study"
+                            class="category-chip px-4 py-2 rounded-full border-2 border-gray-300 text-gray-600 font-medium transition-all">Case
+                            Studies</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Resources Grid -->
+        <section class="py-16 bg-white">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8" id="resourcesGrid">
+
+                    <!-- Whitepaper 1 -->
+                    <div class="resource-card bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl border border-gray-100"
+                        data-category="whitepaper" data-title="future of construction management">
+                        <div class="bg-primary/10 p-6">
+                            <i class="bi bi-file-pdf text-4xl text-primary"></i>
+                        </div>
+                        <div class="p-6">
+                            <span class="text-xs text-secondary font-semibold uppercase tracking-wide">Whitepaper</span>
+                            <h3 class="text-xl font-heading font-bold text-primary mt-2 mb-2">The Future of Construction
+                                Management: AI, BIM & Beyond</h3>
+                            <p class="text-gray-600 text-sm mb-4">Explore emerging technologies transforming the
+                                construction industry and how to leverage them for competitive advantage.</p>
+                            <div class="flex items-center justify-between text-sm text-gray-500">
+                                <span><i class="bi bi-download"></i> 2.4 MB PDF</span>
+                                <span><i class="bi bi-clock"></i> 24 pages</span>
+                                <button
+                                    class="text-secondary font-semibold hover:text-primary transition download-btn">Download
+                                    →</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Guide 1 -->
+                    <div class="resource-card bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl border border-gray-100"
+                        data-category="guide" data-title="project management best practices">
+                        <div class="bg-secondary/10 p-6">
+                            <i class="bi bi-journal-bookmark-fill text-4xl text-secondary"></i>
+                        </div>
+                        <div class="p-6">
+                            <span class="text-xs text-secondary font-semibold uppercase tracking-wide">Guide</span>
+                            <h3 class="text-xl font-heading font-bold text-primary mt-2 mb-2">Project Management Best
+                                Practices Guide</h3>
+                            <p class="text-gray-600 text-sm mb-4">Comprehensive guide covering risk management,
+                                scheduling, stakeholder communication, and quality control.</p>
+                            <div class="flex items-center justify-between text-sm text-gray-500">
+                                <span><i class="bi bi-download"></i> 3.1 MB PDF</span>
+                                <span><i class="bi bi-clock"></i> 42 pages</span>
+                                <button
+                                    class="text-secondary font-semibold hover:text-primary transition download-btn">Download
+                                    →</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Template 1 -->
+                    <div class="resource-card bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl border border-gray-100"
+                        data-category="template" data-title="rfp template">
+                        <div class="bg-accent/10 p-6">
+                            <i class="bi bi-file-earmark-spreadsheet text-4xl text-accent"></i>
+                        </div>
+                        <div class="p-6">
+                            <span class="text-xs text-secondary font-semibold uppercase tracking-wide">Template</span>
+                            <h3 class="text-xl font-heading font-bold text-primary mt-2 mb-2">Request for Proposal (RFP)
+                                Template</h3>
+                            <p class="text-gray-600 text-sm mb-4">Professional RFP template for construction projects,
+                                including scope, evaluation criteria, and submission requirements.</p>
+                            <div class="flex items-center justify-between text-sm text-gray-500">
+                                <span><i class="bi bi-download"></i> 450 KB DOCX</span>
+                                <span><i class="bi bi-file-text"></i> Editable</span>
+                                <button
+                                    class="text-secondary font-semibold hover:text-primary transition download-btn">Download
+                                    →</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Whitepaper 2 -->
+                    <div class="resource-card bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl border border-gray-100"
+                        data-category="whitepaper" data-title="sustainable construction">
+                        <div class="bg-primary/10 p-6">
+                            <i class="bi bi-tree text-4xl text-primary"></i>
+                        </div>
+                        <div class="p-6">
+                            <span class="text-xs text-secondary font-semibold uppercase tracking-wide">Whitepaper</span>
+                            <h3 class="text-xl font-heading font-bold text-primary mt-2 mb-2">Sustainable Construction:
+                                Achieving Net Zero</h3>
+                            <p class="text-gray-600 text-sm mb-4">Strategies for reducing carbon footprint, implementing
+                                green materials, and achieving LEED certification.</p>
+                            <div class="flex items-center justify-between text-sm text-gray-500">
+                                <span><i class="bi bi-download"></i> 1.8 MB PDF</span>
+                                <span><i class="bi bi-clock"></i> 18 pages</span>
+                                <button
+                                    class="text-secondary font-semibold hover:text-primary transition download-btn">Download
+                                    →</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Guide 2 -->
+                    <div class="resource-card bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl border border-gray-100"
+                        data-category="guide" data-title="cost estimation guide">
+                        <div class="bg-secondary/10 p-6">
+                            <i class="bi bi-calculator-fill text-4xl text-secondary"></i>
+                        </div>
+                        <div class="p-6">
+                            <span class="text-xs text-secondary font-semibold uppercase tracking-wide">Guide</span>
+                            <h3 class="text-xl font-heading font-bold text-primary mt-2 mb-2">Construction Cost
+                                Estimation Guide</h3>
+                            <p class="text-gray-600 text-sm mb-4">Learn best practices for accurate cost forecasting,
+                                value engineering, and budget control.</p>
+                            <div class="flex items-center justify-between text-sm text-gray-500">
+                                <span><i class="bi bi-download"></i> 2.2 MB PDF</span>
+                                <span><i class="bi bi-clock"></i> 35 pages</span>
+                                <button
+                                    class="text-secondary font-semibold hover:text-primary transition download-btn">Download
+                                    →</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Template 2 -->
+                    <div class="resource-card bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl border border-gray-100"
+                        data-category="template" data-title="project schedule template">
+                        <div class="bg-accent/10 p-6">
+                            <i class="bi bi-calendar-check text-4xl text-accent"></i>
+                        </div>
+                        <div class="p-6">
+                            <span class="text-xs text-secondary font-semibold uppercase tracking-wide">Template</span>
+                            <h3 class="text-xl font-heading font-bold text-primary mt-2 mb-2">Project Schedule & Gantt
+                                Chart Template</h3>
+                            <p class="text-gray-600 text-sm mb-4">Excel-based template for tracking milestones, critical
+                                path, and resource allocation.</p>
+                            <div class="flex items-center justify-between text-sm text-gray-500">
+                                <span><i class="bi bi-download"></i> 320 KB XLSX</span>
+                                <span><i class="bi bi-table"></i> Editable</span>
+                                <button
+                                    class="text-secondary font-semibold hover:text-primary transition download-btn">Download
+                                    →</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Case Study 1 -->
+                    <div class="resource-card bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl border border-gray-100"
+                        data-category="case-study" data-title="healthcare renovation">
+                        <div class="bg-primary/10 p-6">
+                            <i class="bi bi-hospital text-4xl text-primary"></i>
+                        </div>
+                        <div class="p-6">
+                            <span class="text-xs text-secondary font-semibold uppercase tracking-wide">Case Study</span>
+                            <h3 class="text-xl font-heading font-bold text-primary mt-2 mb-2">Healthcare Facility
+                                Renovation: Zero Disruption</h3>
+                            <p class="text-gray-600 text-sm mb-4">How we managed a complex hospital renovation while
+                                maintaining full operations.</p>
+                            <div class="flex items-center justify-between text-sm text-gray-500">
+                                <span><i class="bi bi-download"></i> 1.5 MB PDF</span>
+                                <span><i class="bi bi-clock"></i> 12 pages</span>
+                                <button
+                                    class="text-secondary font-semibold hover:text-primary transition download-btn">Download
+                                    →</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Whitepaper 3 -->
+                    <div class="resource-card bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl border border-gray-100"
+                        data-category="whitepaper" data-title="risk management">
+                        <div class="bg-primary/10 p-6">
+                            <i class="bi bi-shield-check text-4xl text-primary"></i>
+                        </div>
+                        <div class="p-6">
+                            <span class="text-xs text-secondary font-semibold uppercase tracking-wide">Whitepaper</span>
+                            <h3 class="text-xl font-heading font-bold text-primary mt-2 mb-2">Enterprise Risk Management
+                                in Construction</h3>
+                            <p class="text-gray-600 text-sm mb-4">Proactive strategies for identifying, assessing, and
+                                mitigating project risks.</p>
+                            <div class="flex items-center justify-between text-sm text-gray-500">
+                                <span><i class="bi bi-download"></i> 2.1 MB PDF</span>
+                                <span><i class="bi bi-clock"></i> 22 pages</span>
+                                <button
+                                    class="text-secondary font-semibold hover:text-primary transition download-btn">Download
+                                    →</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Guide 3 -->
+                    <div class="resource-card bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl border border-gray-100"
+                        data-category="guide" data-title="safety compliance">
+                        <div class="bg-secondary/10 p-6">
+                            <i class="bi bi-shield-plus text-4xl text-secondary"></i>
+                        </div>
+                        <div class="p-6">
+                            <span class="text-xs text-secondary font-semibold uppercase tracking-wide">Guide</span>
+                            <h3 class="text-xl font-heading font-bold text-primary mt-2 mb-2">OSHA Compliance & Safety
+                                Management Guide</h3>
+                            <p class="text-gray-600 text-sm mb-4">Essential safety protocols, training requirements, and
+                                incident prevention strategies.</p>
+                            <div class="flex items-center justify-between text-sm text-gray-500">
+                                <span><i class="bi bi-download"></i> 2.8 MB PDF</span>
+                                <span><i class="bi bi-clock"></i> 48 pages</span>
+                                <button
+                                    class="text-secondary font-semibold hover:text-primary transition download-btn">Download
+                                    →</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Template 3 -->
+                    <div class="resource-card bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl border border-gray-100"
+                        data-category="template" data-title="change order template">
+                        <div class="bg-accent/10 p-6">
+                            <i class="bi bi-pencil-square text-4xl text-accent"></i>
+                        </div>
+                        <div class="p-6">
+                            <span class="text-xs text-secondary font-semibold uppercase tracking-wide">Template</span>
+                            <h3 class="text-xl font-heading font-bold text-primary mt-2 mb-2">Change Order Management
+                                Template</h3>
+                            <p class="text-gray-600 text-sm mb-4">Track and manage project change orders with approval
+                                workflows and cost impact analysis.</p>
+                            <div class="flex items-center justify-between text-sm text-gray-500">
+                                <span><i class="bi bi-download"></i> 280 KB XLSX</span>
+                                <span><i class="bi bi-table"></i> Editable</span>
+                                <button
+                                    class="text-secondary font-semibold hover:text-primary transition download-btn">Download
+                                    →</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Case Study 2 -->
+                    <div class="resource-card bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl border border-gray-100"
+                        data-category="case-study" data-title="infrastructure project">
+                        <div class="bg-primary/10 p-6">
+                            <i class="bi bi-bridge text-4xl text-primary"></i>
+                        </div>
+                        <div class="p-6">
+                            <span class="text-xs text-secondary font-semibold uppercase tracking-wide">Case Study</span>
+                            <h3 class="text-xl font-heading font-bold text-primary mt-2 mb-2">I-35 Corridor Expansion:
+                                Infrastructure Excellence</h3>
+                            <p class="text-gray-600 text-sm mb-4">Managing stakeholder coordination, environmental
+                                compliance, and accelerated schedule.</p>
+                            <div class="flex items-center justify-between text-sm text-gray-500">
+                                <span><i class="bi bi-download"></i> 1.9 MB PDF</span>
+                                <span><i class="bi bi-clock"></i> 14 pages</span>
+                                <button
+                                    class="text-secondary font-semibold hover:text-primary transition download-btn">Download
+                                    →</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Whitepaper 4 -->
+                    <div class="resource-card bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl border border-gray-100"
+                        data-category="whitepaper" data-title="digital transformation">
+                        <div class="bg-primary/10 p-6">
+                            <i class="bi bi-laptop text-4xl text-primary"></i>
+                        </div>
+                        <div class="p-6">
+                            <span class="text-xs text-secondary font-semibold uppercase tracking-wide">Whitepaper</span>
+                            <h3 class="text-xl font-heading font-bold text-primary mt-2 mb-2">Digital Transformation in
+                                Construction</h3>
+                            <p class="text-gray-600 text-sm mb-4">Leveraging BIM, IoT, and cloud-based project
+                                management tools for efficiency.</p>
+                            <div class="flex items-center justify-between text-sm text-gray-500">
+                                <span><i class="bi bi-download"></i> 1.6 MB PDF</span>
+                                <span><i class="bi bi-clock"></i> 20 pages</span>
+                                <button
+                                    class="text-secondary font-semibold hover:text-primary transition download-btn">Download
+                                    →</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- No Results Message -->
+                <div id="noResults" class="text-center py-16 hidden">
+                    <i class="bi bi-folder2-open text-6xl text-gray-400 mb-4 block"></i>
+                    <h3 class="text-2xl font-heading text-gray-600">No resources found</h3>
+                    <p class="text-gray-500 mt-2">Try adjusting your search or category filter</p>
+                </div>
+
+                <!-- Newsletter Signup -->
+                <div class="mt-16 bg-gradient-to-r from-primary/5 to-accent/5 rounded-2xl p-8 text-center"
+                    data-aos="fade-up">
+                    <i class="bi bi-envelope-paper text-4xl text-secondary mb-3 block"></i>
+                    <h3 class="text-2xl font-heading font-bold text-primary mb-2">Get New Resources Directly</h3>
+                    <p class="text-gray-600 mb-4">Subscribe to receive our latest whitepapers, guides, and templates</p>
+                    <div class="flex flex-col sm:flex-row gap-3 max-w-md mx-auto">
+                        <input type="email" placeholder="Your email address"
+                            class="flex-1 px-5 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-secondary">
+                        <button class="btn-primary-premium px-6 py-3 rounded-xl font-semibold">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Resource -->
+        <section class="py-16 bg-lightBg">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="bg-white rounded-3xl shadow-xl overflow-hidden" data-aos="zoom-in">
+                    <div class="grid md:grid-cols-2">
+                        <div class="p-8 md:p-12">
+                            <span class="text-secondary font-semibold uppercase tracking-wide text-sm">Featured
+                                Resource</span>
+                            <h2 class="text-2xl md:text-3xl font-heading font-bold text-primary mt-2 mb-4">Complete
+                                Project Management Toolkit</h2>
+                            <p class="text-gray-600 mb-4">Everything you need to manage construction projects
+                                effectively. Includes templates, checklists, and best practices guide.</p>
+                            <ul class="space-y-2 mb-6">
+                                <li class="flex items-center gap-2 text-sm"><i
+                                        class="bi bi-check-circle-fill text-secondary"></i> 15+ Project Management
+                                    Templates</li>
+                                <li class="flex items-center gap-2 text-sm"><i
+                                        class="bi bi-check-circle-fill text-secondary"></i> Risk Assessment Matrix</li>
+                                <li class="flex items-center gap-2 text-sm"><i
+                                        class="bi bi-check-circle-fill text-secondary"></i> Communication Plan Template
+                                </li>
+                                <li class="flex items-center gap-2 text-sm"><i
+                                        class="bi bi-check-circle-fill text-secondary"></i> Quality Control Checklist
+                                </li>
+                            </ul>
+                            <button
+                                class="btn-primary-premium px-6 py-3 rounded-xl font-semibold inline-flex items-center gap-2">Download
+                                Full Toolkit <i class="bi bi-download"></i></button>
+                        </div>
+                        <div class="bg-primary p-8 md:p-12 flex items-center justify-center">
+                            <i class="bi bi-files text-8xl text-white/30"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Premium Footer -->
+    <footer class="footer-premium bg-primary text-white pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-10">
+                <div>
+                    <div class="flex items-center gap-2 mb-4">
+                        <i class="bi bi-building text-3xl text-secondary"></i>
+                        <span class="font-heading text-2xl font-bold">Vertex<span
+                                class="text-secondary">PM</span></span>
+                    </div>
+                    <p class="text-gray-300 text-sm leading-relaxed">Trusted project & construction managers delivering
+                        excellence across residential, commercial, and industrial sectors.</p>
+                    <div class="flex gap-4 mt-6">
+                        <a href="#"
+                            class="social-icon w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-secondary transition-colors"><i
+                                class="bi bi-linkedin"></i></a>
+                        <a href="#"
+                            class="social-icon w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-secondary transition-colors"><i
+                                class="bi bi-instagram"></i></a>
+                        <a href="#"
+                            class="social-icon w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-secondary transition-colors"><i
+                                class="bi bi-twitter-x"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-heading text-xl font-bold mb-4">Our Office</h4>
+                    <address class="not-italic text-gray-300 text-sm leading-relaxed">
+                        [OFFICE ADDRESS]<br>
+                        New York, NY 10001<br>
+                        <span class="block mt-2">📞 [PHONE]</span>
+                        <span>✉️ [EMAIL]</span>
+                    </address>
+                </div>
+                <div>
+                    <h4 class="font-heading text-xl font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-gray-300 text-sm">
+                        <li><a href="client-portal.html" class="hover:text-secondary transition">Client Portal</a></li>
+                        <li><a href="resources.html" class="hover:text-secondary transition">Resource Library</a></li>
+                        <li><a href="careers.html" class="hover:text-secondary transition">Careers</a></li>
+                        <li><a href="terms.html" class="hover:text-secondary transition">Terms of Service</a></li>
+                        <li><a href="privacy.html" class="hover:text-secondary transition">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-heading text-xl font-bold mb-4">Newsletter</h4>
+                    <p class="text-gray-300 text-sm mb-3">Industry insights, project updates, and case studies.</p>
+                    <div class="flex">
+                        <input type="email" placeholder="Your email"
+                            class="flex-1 px-4 py-2 rounded-l-lg text-black focus:outline-none focus:ring-2 focus:ring-secondary">
+                        <button
+                            class="bg-secondary px-5 rounded-r-lg text-primary font-bold hover:bg-accent hover:text-white transition">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-12 pt-6 text-center text-gray-400 text-sm">
+                © 2025 Vertex Project Management — Licensed & Insured | PMI Registered Education Provider | Safety First
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 800, once: true, offset: 100 });
+
+        const mobileBtn = document.getElementById('mobileMenuBtn');
+        if (mobileBtn) {
+            mobileBtn.addEventListener('click', () => {
+                document.getElementById('mobileMenu').classList.toggle('hidden');
+            });
+        }
+
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('.navbar-premium');
+            if (window.scrollY > 50) {
+                nav.classList.add('nav-scrolled');
+            } else {
+                nav.classList.remove('nav-scrolled');
+            }
+        });
+
+        // Filter functionality
+        const categoryBtns = document.querySelectorAll('.category-chip');
+        const resources = document.querySelectorAll('.resource-card');
+        const searchInput = document.getElementById('searchInput');
+        const noResults = document.getElementById('noResults');
+
+        function filterResources() {
+            const activeCategory = document.querySelector('.category-chip.active')?.getAttribute('data-category') || 'all';
+            const searchTerm = searchInput?.value.toLowerCase() || '';
+
+            let visibleCount = 0;
+
+            resources.forEach(resource => {
+                const category = resource.getAttribute('data-category');
+                const title = resource.getAttribute('data-title') || resource.querySelector('h3')?.innerText.toLowerCase() || '';
+
+                const matchesCategory = activeCategory === 'all' || category === activeCategory;
+                const matchesSearch = searchTerm === '' || title.includes(searchTerm);
+
+                if (matchesCategory && matchesSearch) {
+                    resource.style.display = 'block';
+                    visibleCount++;
+                } else {
+                    resource.style.display = 'none';
+                }
+            });
+
+            if (noResults) {
+                if (visibleCount === 0) {
+                    noResults.classList.remove('hidden');
+                } else {
+                    noResults.classList.add('hidden');
+                }
+            }
+        }
+
+        categoryBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                categoryBtns.forEach(b => b.classList.remove('active', 'bg-primary', 'text-white', 'border-primary'));
+                categoryBtns.forEach(b => b.classList.add('border-gray-300', 'text-gray-600'));
+                btn.classList.add('active', 'bg-primary', 'text-white', 'border-primary');
+                btn.classList.remove('border-gray-300', 'text-gray-600');
+                filterResources();
+            });
+        });
+
+        if (searchInput) {
+            searchInput.addEventListener('input', filterResources);
+        }
+
+        filterResources();
+
+        // Download button simulation
+        const downloadBtns = document.querySelectorAll('.download-btn');
+        downloadBtns.forEach(btn => {
+            btn.addEventListener('click', (e) => {
+                e.preventDefault();
+                alert('Resource download would start. In production, this would link to the actual PDF/Excel file.');
+            });
+        });
+    </script>
+</body>
+
+</html>
